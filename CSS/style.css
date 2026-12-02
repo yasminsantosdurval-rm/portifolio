@@ -1,0 +1,316 @@
+:root {
+    --rosa: #CD7D7E;
+    --rosa-claro: #F4DAD9;
+    --fundo: #F6E8E5;
+    --branco: #FFFFFF;
+    --texto: #493B3B;
+    --dourado: #C5A46D;
+}
+
+@font-face {
+    font-family: "Playfair";
+    src: url("../fonts/PlayfairDisplay-VariableFont_wght.ttf");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: var(--fundo);
+    color: var(--texto);
+}
+
+h1, h2, h3 {
+    font-family: "Playfair", Georgia, serif;
+}
+
+/* Menu */
+
+header {
+    background: var(--branco);
+    padding: 20px 5%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+nav h2, section h2 {
+    color: var(--rosa);
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+}
+
+nav a {
+    display: block;
+    padding: 9px 14px;
+    border-radius: 25px;
+    background: var(--fundo);
+    color: var(--texto);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    background: var(--rosa);
+    color: var(--branco);
+}
+
+.botao-pdf {
+    padding: 10px 15px;
+    background: var(--dourado);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* Início e foto */
+
+.inicio {
+    min-height: 500px;
+    padding: 70px 12%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--rosa-claro), var(--fundo), var(--rosa-claro));
+}
+
+.inicio-conteudo {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    max-width: 1000px;
+}
+
+.foto-perfil {
+    width: 230px;
+    height: 230px;
+    min-width: 230px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid var(--dourado);
+}
+
+.foto-perfil img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.inicio-texto {
+    flex: 1;
+}
+
+.subtitulo {
+    color: var(--rosa);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.inicio h1 {
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.inicio p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Seções */
+
+section:not(.inicio) {
+    padding: 60px 12%;
+    line-height: 1.7;
+}
+
+section h2 {
+    font-size: 29px;
+    margin-bottom: 20px;
+}
+
+section h3 {
+    color: var(--dourado);
+    font-size: 23px;
+    margin: 18px 0;
+}
+
+section p {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+#sobre, #interesses {
+    background: var(--branco);
+}
+
+#senai, #conexoes, #contato {
+    background: var(--fundo);
+}
+
+#senai {
+    column-count: 2;
+    column-gap: 35px;
+}
+
+#senai h2 {
+    column-span: all;
+}
+
+/* Redes sociais */
+
+.redes-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.redes-container a {
+    padding: 12px 24px;
+    background: linear-gradient(135deg, var(--rosa), #D99A9A);
+    color: white;
+    text-decoration: none;
+    border: 2px solid var(--dourado);
+    border-radius: 25px;
+}
+
+.redes-container a:hover {
+    background: var(--dourado);
+}
+
+/* Salão Yasmin Beauty */
+
+#salao {
+    background: linear-gradient(120deg, var(--rosa-claro), var(--branco));
+}
+
+#salao h3 {
+    color: var(--rosa);
+}
+
+#salao img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 20px auto;
+    border: 4px solid var(--dourado);
+    border-radius: 15px;
+}
+
+/* Rodapé */
+
+footer {
+    padding: 30px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, var(--rosa), #D99A9A);
+}
+
+footer p {
+    margin-bottom: 8px;
+}
+
+/* Celular */
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+
+    .inicio {
+        padding: 50px 8%;
+    }
+
+    .inicio-conteudo {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .foto-perfil {
+        width: 180px;
+        height: 180px;
+        min-width: 180px;
+    }
+
+    .inicio h1 {
+        font-size: 36px;
+    }
+
+    section:not(.inicio) {
+        padding: 40px 8%;
+    }
+
+    #senai {
+        column-count: 1;
+    }
+
+    .redes-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .redes-container a {
+        width: 100%;
+        max-width: 250px;
+        text-align: center;
+    }
+
+    #salao img {
+        max-width: 100%;
+    }
+}
+
+/* Impressão */
+
+@page {
+    size: A4;
+    margin: 1.5cm;
+}
+
+@media print {
+    header, .botao-pdf {
+        display: none;
+    }
+
+    body, .inicio, #salao, footer {
+        background: white;
+        color: black;
+    }
+
+    section:not(.inicio) {
+        padding: 20px 0;
+    }
+
+    * {
+        animation: none !important;
+        transition: none !important;
+        transform: none !important;
+        box-shadow: none !important;
+    }
+}
